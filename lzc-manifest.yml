@@ -27,8 +27,8 @@ services:
     mem_limit: 512M
   portabase-app:
     # docker.io/portabase/portabase:1.2.4
-    # upstream: docker.io/portabase/portabase:1.39.0
-    image: registry.lazycat.cloud/czyt/portabase/portabase:4e0599c3273dece8
+    # upstream: docker.io/portabase/portabase:1.39.2
+    image: registry.lazycat.cloud/czyt/portabase/portabase:59f8752501387638
     environment:
       - TZ={{.U.timezone}}
       - NODE_ENV=production
